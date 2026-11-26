@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma Component Delivery"
+  short_description: "QA and document Figma components with human approval, on any Figma plan"
+  default_prompt: "Use $figma-component-delivery to QA this Figma component on a QA Board, recheck it after my changes, and document it with human approval gates."
